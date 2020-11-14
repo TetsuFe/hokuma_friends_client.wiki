@@ -1,2 +1,2 @@
-- [ゲームフロー]()
+- [ゲームフロー](https://github.com/TetsuFe/hokuma_friends_client/wiki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%95%E3%83%AD%E3%83%BC)
 - [各Sceneの説明](https://github.com/TetsuFe/hokuma_friends_client/wiki/%E5%90%84Scene%E3%81%AE%E8%AA%AC%E6%98%8E)
